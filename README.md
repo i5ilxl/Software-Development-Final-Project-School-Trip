@@ -1,1 +1,9 @@
-# Software-Development-Final-Project-School-Trip
+# School Trip Booking
+
+## About
+
+## How to use it
+
+## How to add a change
+
+## Team
