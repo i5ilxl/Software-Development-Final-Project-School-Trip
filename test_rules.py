@@ -7,7 +7,7 @@ Run with:  python test_rules.py   (or: pytest)
 from rules import can_book, booking_status
 
 # can_book(booked_seats, days_before_trip) -> "booked", "waiting_list", "closed"
-LIMIT_CASES = [ LIMIT_CASES = [
+LIMIT_CASES = [
     ((44, 10), "booked"),        # TC1
     ((45, 10), "waiting_list"),  # TC2
 ]
