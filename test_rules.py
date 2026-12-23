@@ -11,8 +11,8 @@ LIMIT_CASES = [ ((45, 10), "waiting_list"),  # TC2
 ]
 
 # booking_status(has_consent, hours_since_booking) -> "confirmed", "held", "cancelled"
-SPECIAL_CASES = [
-]
+SPECIAL_CASES = [ ((False, 47), "held"),  # TC3
+] 
 
 
 def test_limit_cases():
