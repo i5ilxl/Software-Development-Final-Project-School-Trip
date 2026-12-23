@@ -40,6 +40,6 @@ def booking_status(has_consent, hours_since_booking):
         return "cancelled"
     if has_consent:
         return "confirmed"
-    if hours_since_booking > CONSENT_HOURS:
+    if hours_since_booking >= CONSENT_HOURS:
         return "cancelled"
     return "held"
