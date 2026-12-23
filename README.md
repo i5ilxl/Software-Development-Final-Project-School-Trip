@@ -29,3 +29,7 @@ Sarah Alajlan: Product Owner
 Layan: QA Engineer
 
 Atheer Alateeq: QA Tester
+
+Hessah Alkhalifah: Code Reviewer
+
+Jomana Aljeraiwi: Project Coordinator 
