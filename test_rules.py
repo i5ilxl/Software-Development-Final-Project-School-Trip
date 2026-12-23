@@ -1,0 +1,37 @@
+"""Tests for rules.py (Scenario C: School trip).
+
+Line format: ((inputs), expected result),  # TC1
+Run with:  python test_rules.py   (or: pytest)
+"""
+
+from rules import can_book, booking_status
+
+# can_book(booked_seats, days_before_trip) -> "booked", "waiting_list", "closed"
+LIMIT_CASES = [
+]
+
+# booking_status(has_consent, hours_since_booking) -> "confirmed", "held", "cancelled"
+SPECIAL_CASES = [
+]
+
+
+def test_limit_cases():
+    for inputs, expected in LIMIT_CASES:
+        assert can_book(*inputs) == expected
+
+
+def test_special_cases():
+    for inputs, expected in SPECIAL_CASES:
+        assert booking_status(*inputs) == expected
+
+
+if __name__ == "__main__":
+    failed = 0
+    for name, func, cases in [("can_book", can_book, LIMIT_CASES),
+                              ("booking_status", booking_status, SPECIAL_CASES)]:
+        for inputs, expected in cases:
+            actual = func(*inputs)
+            ok = actual == expected
+            failed += not ok
+            print(("PASS" if ok else "FAIL"), f"{name}{inputs}: expected {expected!r}, got {actual!r}")
+    print("All tests passed" if failed == 0 else f"{failed} test(s) failed")
