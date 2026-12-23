@@ -7,12 +7,14 @@ Run with: python test_rules.py (or: pytest)
 from rules import can_book, booking_status
 
 # can_book(booked_seats, days_before_trip)
+# TC1-TC2: the last free seat (44) and a full bus (45)
 LIMIT_CASES = [
     ((44, 10), "booked"),        # TC1
     ((45, 10), "waiting_list"),  # TC2
 ]
 
 # booking_status(has_consent, hours_since_booking)
+# TC3-TC4: one hour before 48 hours, and exactly at 48 hours
 SPECIAL_CASES = [
     ((False, 47), "held"),       # TC3
     ((False, 48), "cancelled"),  # TC4
