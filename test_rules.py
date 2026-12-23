@@ -11,7 +11,7 @@ LIMIT_CASES = [ LIMIT_CASES = [
     ((44, 10), "booked"),        # TC1
     ((45, 10), "waiting_list"),  # TC2
 ]
-]
+
 
 # booking_status(has_consent, hours_since_booking) -> "confirmed", "held", "cancelled"
 SPECIAL_CASES = [  ((False, 48), "cancelled"),  # TC4
