@@ -11,3 +11,4 @@ Expected: "cancelled"
 Actual: "held"
 
 Issue: #4
+Status: Fixed by Noura in version v1.0.0. Issue #4 is closed.
